@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Contactar con Quesito</title>
+</head>
+<link rel="stylesheet" href="style.css">
+
+<body>
+  
+
+  <nav class="sidebar">
+    <a href="index.html">Inicio</a>
+    <a href="about.html">Acerca de nosotros</a>
+    <a href="contact.html">contactar con quesito</a>
+  </nav>
+
+  <main>
+    <h1>¿Quieres hablar con Quesito?... si te lo permite</h1>
+
+    <div class="texto-de-nosotros">
+      <p><em>"Los humanos pueden escribirme. Lo leeré cuando quiera."</em></p>
+    </div>
+
+    <div class="contenido-contacto">
+
+      <p class="intro-contacto">
+        Si tienes algo importante que decirme (o quieres enviarme atún),
+        puedes intentar contactarme aquí. No prometo responder pronto...
+        ni tarde. Soy un gato.
+      </p>
+<!-- NOTAS PERSONALES: CON EL type="email" el navegador verifica que se este agregando un correo electronico -->
+<!--El placeholder lo utilizamos como el ejemplo del recuadro para rellenar con nuestra informacion-->
+<!--El <label>  es la descripcion del campo o la instruccion qu mira el ususario antes de completar el campo-->
+    <!--el <input> es mi "cajita" en la que va mi informacion-->
+    <!--con <requires> me aparece un mensaje si coloco mi cursor encima de mi cuadro de inf. "completa este campo"-->
+<form class="formulario">
+
+        <div class="campo">
+          <label for="nombre">Tu nombre (o apodo, no me importa mucho)</label>
+          <input type="text" id="nombre" placeholder="Ej: Mi esclavo número 1" required>
+        </div>
+<!--Con el <small> el navegador lo muestra automáticamente en un tamaño más chico que el texto normal-->
+        <div class="campo">
+          <label for="correo">Tu correo electrónico</label>
+          <input type="email" id="correo" placeholder="tuhumano@correo.com" required>
+          <small>Lo usaré para ignorarte de forma más organizada.</small>
+        </div>
+<!-- utilizamos <select> para crear mi lista y poder seleccionar una opcion -->
+    <!-- utilizamos <option> dentro de select para crear una lista con posibles eleccion a mi gusto  -->
+        <div class="campo">
+          <label for="asunto">¿Qué me traes?</label>
+          <select id="asunto" >
+            <option>Quiero mandarte atún</option>
+            <option>Tengo una pregunta sobre los gatos</option>
+            <option>Quiero disculparme por tener un perro</option>
+            <option>Otro (menos interesante)</option>
+          </select>
+        </div>
+
+        <!-- aqui utilizamos <textarea> para que el usuario tenga su caja de comentarios y el tamaño lo modificamos en nuestro css -->
+
+        <div class="campo">
+          <label for="mensaje">Tu mensaje</label>
+          <textarea id="mensaje" placeholder="Escribe aquí. Sé breve, mi tiempo es valioso..." required></textarea>
+          <small>Mínimo que valga la pena mi tiempo.</small>
+        </div>
+
+        <!-- con el type="submit" le decimos al navegador "cuando hagan clic aquí, intenta enviar toda la informacion"
+         el tamaño y color lo modificamos en el css  -->
+
+         <!--<button> es el boton quee mira el usuario para enviar la informacion-->
+
+        <button type="submit">Enviar (con suerte)</button>
+        <small>* Quesito responderá entre 3 y 47 días hábiles felinos.</small>
+
+      </form>
+      <!-- el form lo utilizamos para delimitar un formulario (sin el el button no sabria a que formulario le esta respondiendo) -->
+
+    </div>
+  </main>
+
+  <footer>
+    <p>Blog Quesito</p>
+    <p>Autor: JOSE ARTURO RAMIREZ SOTO</p>
+    <p>Email: quesito2026@gmail.com</p>
+  </footer>
+
+  <script src="https://replit.com/public/js/replit-badge-v2.js" theme="dark" position="bottom-right"></script>
+
+</body>
+</html>

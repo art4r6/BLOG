@@ -2,4 +2,338 @@ html {
     height: 100%;
     width: 100%;
   }
+
+
+
+/* aqui estoy utilizando mi clase imagen para colocar mi imagen en donde necesite */
+  .quesito {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+.quesito img {
+  width: 80%;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+
+
+/* aqui utilizo el footer para colocar mi informacion de contacto en la parte baja de mi blog */
+footer{
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+body {
+  background-color: lightblue;
+  font-family: Georgia, serif;
+}
+
+
+/* aqui estoy utilizando la clase sidebar para colocar mis links o pafinas en la parte izquierda de mi blog (investigado en internet) */
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 200px;
+  height: 100%;
+  background-color: dimgray;
+  padding-top: 20px;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  padding: 15px;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  background-color: black;
+}
+
+main {
+  margin-left: 0px;
+  padding: 20px;
+}
+
+body{
+  margin-left: 220px;
+  padding: 20px;
+  font-family: Georgia, serif;
+
+}
+
+.texto {
+  color: black;
+  font-size: 30px;
+  margin-left: 100px;
   
+}
+/* HASTA AQUI CONTROLO MI ESTILO DEL INDEX.HTML */
+
+/* AQUI EMPIEZA EL CONTROL DEL about.html */
+
+h1 {
+  font-family: cursive;
+}
+
+.nosotros {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+.nosotros  img {
+  width: 30%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.texto-de-nosotros {
+  color: black;
+  font-size: 30px;
+  margin-left: 100px;
+  
+}
+
+/* ============================================
+   AQUI EMPIEZA EL CONTROL DEL contact.html
+   ============================================ */
+
+
+/* --- Contenedor principal del formulario --- */
+
+.contenido-contacto {
+
+  /* empuja todo el formulario 100px hacia la derecha 
+     para que no quede pegado al borde izquierdo */
+  margin-left: 100px;
+
+  /* limita el ancho máximo a 600px, en pantallas 
+     grandes el formulario no se estira demasiado */
+  max-width: 600px;
+
+}
+
+
+/* --- Párrafo introductorio arriba del formulario --- */
+
+.intro-contacto {
+
+  /* el texto mide 20px, un poco más grande que el texto normal */
+  font-size: 20px;
+
+  /* color negro para el texto */
+  color: black;
+
+  /* espacio de 24px debajo del párrafo 
+     para separarlo visualmente del formulario */
+  margin-bottom: 24px;
+
+  /* pone el texto en cursiva, como si fuera una cita especial */
+  font-style: italic;
+
+}
+
+
+/* --- El formulario completo --- */
+
+.formulario {
+
+  /* activa el sistema flex, que permite controlar 
+     cómo se acomodan los elementos adentro */
+  display: flex;
+
+  /* apila todos los campos uno debajo del otro en columna */
+  flex-direction: column;
+
+  /* pone automáticamente 18px de espacio entre cada campo,
+     sin tener que ponérselo uno por uno */
+  gap: 18px;
+
+}
+
+
+/* --- Cada campo individual (label + input juntos) --- */
+
+.campo {
+
+  /* activa flex dentro de cada campo individual */
+  display: flex;
+
+  /* apila el label encima del input */
+  flex-direction: column;
+
+  /* 5px de espacio entre el label y el input 
+     para que no queden pegados */
+  gap: 5px;
+
+}
+
+
+/* --- El texto descriptivo de cada campo --- */
+
+.campo label {
+
+  /* .campo label significa: aplica esto solo a los label 
+     que estén dentro de un elemento con clase .campo */
+
+  /* el texto mide 18px para que se vea como título del campo */
+  font-size: 18px;
+
+  /* negritas para que el label resalte sobre el input */
+  font-weight: bold;
+
+  /* color negro */
+  color: black;
+
+}
+
+
+/* --- Los cajones donde el usuario escribe --- */
+
+.campo input,
+.campo textarea,
+.campo select {
+
+  /* la coma significa: aplica exactamente las mismas reglas 
+     a input, textarea y select al mismo tiempo */
+
+  /* espacio interior del cajón: 
+     8px arriba y abajo, 12px a la izquierda y derecha */
+  padding: 8px 12px;
+
+  /* tamaño del texto que el usuario escribe dentro */
+  font-size: 16px;
+
+  /* borde azul de 2px alrededor de cada cajón */
+  border: 2px solid steelblue;
+
+  /* redondea las esquinas, entre más alto el número 
+     más redondeadas quedan */
+  border-radius: 6px;
+
+  /* fondo azul muy clarito dentro de los cajones
+     #f0f8ff es el código hexadecimal de ese color */
+  background-color: #f0f8ff;
+
+  /* color del texto que escribe el usuario */
+  color: black;
+
+}
+
+
+/* --- Reglas extra solo para el área de mensaje --- */
+
+.campo textarea {
+
+  /* esta clase hereda todo lo de arriba 
+     y además agrega estas dos reglas extra */
+
+  /* el textarea nunca puede ser más chico de 100px de alto,
+     pero sí puede crecer si el usuario lo arrastra */
+  min-height: 100px;
+
+  /* el usuario puede arrastrar la esquina para hacerlo más alto,
+     pero no puede cambiar el ancho */
+  resize: vertical;
+
+}
+
+
+/* --- Las notitas de ayuda debajo de cada campo --- */
+
+.campo small {
+
+  /* .campo small significa: aplica esto solo a los small 
+     que estén dentro de un elemento con clase .campo */
+
+  /* texto más chico que el resto para verse como nota secundaria */
+  font-size: 13px;
+
+  /* color azul oscuro para diferenciarlo del label 
+     #2a5a6a es el código hexadecimal de ese color */
+  color: #2a5a6a;
+
+  /* cursiva para diferenciarlo visualmente del label */
+  font-style: italic;
+
+}
+
+
+/* --- El botón de enviar --- */
+
+.formulario button {
+
+  /* .formulario button significa: aplica esto solo 
+     al button que esté dentro del formulario */
+
+  /* el botón solo es tan ancho como el texto que tiene adentro,
+     no ocupa toda la línea */
+  width: fit-content;
+
+  /* espacio interior del botón: 
+     10px arriba y abajo, 24px a los lados */
+  padding: 10px 24px;
+
+  /* fondo gris, igual que el color del sidebar de tu página */
+  background-color: dimgray;
+
+  /* texto blanco para que contraste con el fondo gris */
+  color: white;
+
+  /* quita el borde que los navegadores ponen 
+     a los botones por defecto */
+  border: none;
+
+  /* redondea las esquinas igual que los cajones */
+  border-radius: 6px;
+
+  /* tamaño del texto dentro del botón */
+  font-size: 16px;
+
+  /* cuando el usuario pasa el mouse encima, el cursor 
+     cambia a una manita indicando que es clickeable */
+  cursor: pointer;
+
+}
+
+
+/* --- El botón cuando el mouse está encima --- */
+
+.formulario button:hover {
+
+  /* :hover significa: aplica esto SOLO cuando 
+     el mouse está encima del botón */
+
+  /* el botón cambia de gris a negro al pasar el mouse */
+  background-color: black;
+
+}
+
+
+/* --- La notita final debajo del botón --- */
+
+.formulario > small {
+
+  /* > significa: solo el small que sea hijo DIRECTO del formulario,
+     no los small que están dentro de los .campo */
+
+  /* este small es la notita que dice 
+     "Quesito responderá entre 3 y 47 días hábiles felinos" */
+
+  /* texto chico para que se vea como nota secundaria */
+  font-size: 13px;
+
+  /* mismo color azul oscuro que las otras notitas */
+  color: #2a5a6a;
+
+  /* cursiva igual que las otras notitas */
+  font-style: italic;
+
+}
+
